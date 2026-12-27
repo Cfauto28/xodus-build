@@ -50,3 +50,10 @@ jobs:
         shell: bash
         run: |
           cargo test
+
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ runner.os }}_Build
+          path: target/*
+
